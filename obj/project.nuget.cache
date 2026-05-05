@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "oXN4xCJtTtE=",
+  "success": true,
+  "projectFilePath": "C:\\TestProject\\ECRC\\ECRC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Netizens\\.nuget\\packages\\anglesharp\\0.17.0\\anglesharp.0.17.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\anglesharp.css\\0.17.0\\anglesharp.css.0.17.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.applicationinsights\\2.21.0\\microsoft.applicationinsights.2.21.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.graph\\3.33.0\\microsoft.graph.3.33.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.graph.core\\1.25.1\\microsoft.graph.core.1.25.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identity.client\\4.70.2\\microsoft.identity.client.4.70.2.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identity.client.broker\\4.70.2\\microsoft.identity.client.broker.4.70.2.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identity.client.extensions.msal\\4.70.2\\microsoft.identity.client.extensions.msal.4.70.2.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identity.client.nativeinterop\\0.18.1\\microsoft.identity.client.nativeinterop.0.18.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.2.1\\microsoft.identitymodel.abstractions.8.2.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.2.1\\microsoft.identitymodel.jsonwebtokens.8.2.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identitymodel.logging\\8.2.1\\microsoft.identitymodel.logging.8.2.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.2.1\\microsoft.identitymodel.tokens.8.2.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.netcore.platforms\\1.0.1\\microsoft.netcore.platforms.1.0.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.sharepoint.client\\14.0.4762.1000\\microsoft.sharepoint.client.14.0.4762.1000.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\microsoft.sharepointonline.csom\\16.1.27111.12000\\microsoft.sharepointonline.csom.16.1.27111.12000.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\netstandard.library\\1.6.0\\netstandard.library.1.6.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\pnp.core\\1.15.0\\pnp.core.1.15.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\pnp.framework\\1.18.0\\pnp.framework.1.18.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\portable.xaml\\0.26.0\\portable.xaml.0.26.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\scalar.aspnetcore\\2.14.5\\scalar.aspnetcore.2.14.5.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\scalar.aspnetcore.microsoft\\2.14.5\\scalar.aspnetcore.microsoft.2.14.5.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\system.configuration.configurationmanager\\9.0.0\\system.configuration.configurationmanager.9.0.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\system.directoryservices\\9.0.0\\system.directoryservices.9.0.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.2.1\\system.identitymodel.tokens.jwt.8.2.1.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\system.io.packaging\\9.0.0\\system.io.packaging.9.0.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.0\\system.security.cryptography.protecteddata.9.0.0.nupkg.sha512",
+    "C:\\Users\\Netizens\\.nuget\\packages\\timezoneconverter\\6.1.0\\timezoneconverter.6.1.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'Microsoft.SharePoint.Client 14.0.4762.1000' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\TestProject\\ECRC\\ECRC.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\TestProject\\ECRC\\ECRC.csproj",
+      "libraryId": "Microsoft.SharePoint.Client",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
